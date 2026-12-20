@@ -1,0 +1,11 @@
+﻿roi,ref_pair,cmp_pair,axis,r_cross_pair,r_592,r_128
+loc,sub01_A_vs_sub02_B,sub01_B_vs_sub02_A,1,0.383,0.1835,0.3138
+loc,sub01_A_vs_sub02_B,sub01_A_vs_sub03_B,1,0.6586,0.173,0.3254
+loc,sub01_A_vs_sub02_B,sub01_B_vs_sub03_A,1,0.2855,0.1609,0.2879
+loc,sub01_A_vs_sub02_B,sub02_A_vs_sub03_B,1,0.3741,0.1649,0.1615
+loc,sub01_A_vs_sub02_B,sub02_B_vs_sub03_A,1,0.6235,0.106,0.1325
+vvc,sub01_A_vs_sub02_B,sub01_B_vs_sub02_A,1,0.3357,0.1267,0.3165
+vvc,sub01_A_vs_sub02_B,sub01_A_vs_sub03_B,1,0.6257,0.1626,0.31
+vvc,sub01_A_vs_sub02_B,sub01_B_vs_sub03_A,1,0.2877,0.1843,0.2118
+vvc,sub01_A_vs_sub02_B,sub02_A_vs_sub03_B,1,0.323,0.1563,0.1792
+vvc,sub01_A_vs_sub02_B,sub02_B_vs_sub03_A,1,0.6172,0.1124,0.129

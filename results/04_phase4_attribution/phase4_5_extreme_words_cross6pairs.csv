@@ -1,0 +1,12 @@
+﻿roi,pole,tier,rank,concept,raw_hits_of_6,post_vis_hits_of_6,cons_raw_z,cons_post_vis_z
+loc,Negative,raw_6of6,1,hip,6,5,-3.744,-3.091
+loc,Negative,raw_ge5,1,hip,6,5,-3.744,-3.091
+loc,Negative,raw_ge5,2,lingerie,5,5,-4.07,-3.604
+loc,Negative,raw_ge5,3,chest1,5,5,-3.726,-3.085
+loc,Negative,dual_ge5,1,hip,6,5,-3.744,-3.091
+loc,Negative,dual_ge5,2,lingerie,5,5,-4.07,-3.604
+loc,Negative,dual_ge5,3,chest1,5,5,-3.726,-3.085
+loc,Positive,raw_ge5,1,fire,5,5,2.728,2.936
+loc,Positive,dual_ge5,1,fire,5,5,2.728,2.936
+vvc,Negative,raw_ge5,1,prism,5,5,-3.248,-2.794
+vvc,Negative,dual_ge5,1,prism,5,5,-3.248,-2.794

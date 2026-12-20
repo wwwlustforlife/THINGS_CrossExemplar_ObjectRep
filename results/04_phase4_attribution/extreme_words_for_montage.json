@@ -1,0 +1,148 @@
+[
+  {
+    "roi": "loc",
+    "pole": "Negative",
+    "raw_6of6": [
+      "hip"
+    ],
+    "raw_ge5": [
+      "hip",
+      "lingerie",
+      "chest1"
+    ],
+    "dual_6of6": [],
+    "dual_ge5": [
+      "hip",
+      "lingerie",
+      "chest1"
+    ],
+    "cons_raw_top10": [
+      "lingerie",
+      "hip",
+      "chest1",
+      "retainer",
+      "prism",
+      "wooden_leg",
+      "airbag",
+      "fig",
+      "garter",
+      "tadpole"
+    ],
+    "cons_post_top10": [
+      "lingerie",
+      "fig",
+      "hip",
+      "chest1",
+      "prism",
+      "tent",
+      "crown",
+      "lobster",
+      "airbag",
+      "bumper"
+    ]
+  },
+  {
+    "roi": "loc",
+    "pole": "Positive",
+    "raw_6of6": [],
+    "raw_ge5": [
+      "fire"
+    ],
+    "dual_6of6": [],
+    "dual_ge5": [
+      "fire"
+    ],
+    "cons_raw_top10": [
+      "fire",
+      "bamboo",
+      "scaffolding",
+      "parsley",
+      "guardrail",
+      "clipboard",
+      "flashbulb",
+      "fence",
+      "altar",
+      "popcorn"
+    ],
+    "cons_post_top10": [
+      "fire",
+      "flashbulb",
+      "gearshift",
+      "clipboard",
+      "guardrail",
+      "bamboo",
+      "shovel",
+      "petal",
+      "playing_card",
+      "sheep"
+    ]
+  },
+  {
+    "roi": "vvc",
+    "pole": "Negative",
+    "raw_6of6": [],
+    "raw_ge5": [
+      "prism"
+    ],
+    "dual_6of6": [],
+    "dual_ge5": [
+      "prism"
+    ],
+    "cons_raw_top10": [
+      "prism",
+      "wooden_leg",
+      "waffle_iron",
+      "tattoo",
+      "wand",
+      "sim_card",
+      "lingerie",
+      "fig",
+      "retainer",
+      "footbath"
+    ],
+    "cons_post_top10": [
+      "fig",
+      "wand",
+      "waffle_iron",
+      "prism",
+      "wooden_leg",
+      "paint",
+      "corn",
+      "water_fountain",
+      "punch1",
+      "caterpillar"
+    ]
+  },
+  {
+    "roi": "vvc",
+    "pole": "Positive",
+    "raw_6of6": [],
+    "raw_ge5": [],
+    "dual_6of6": [],
+    "dual_ge5": [],
+    "cons_raw_top10": [
+      "hand",
+      "speaker",
+      "christmas_tree",
+      "jersey",
+      "boy",
+      "couch",
+      "elephant",
+      "fire",
+      "parsley",
+      "paper"
+    ],
+    "cons_post_top10": [
+      "jersey",
+      "playing_card",
+      "hand",
+      "shovel",
+      "speaker",
+      "gearshift",
+      "whisk",
+      "shredder",
+      "odometer",
+      "flashbulb"
+    ]
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "n_concepts": 720,
+  "n_categories": 53,
+  "category53_rank": 53,
+  "n_labeled_53": 592,
+  "n_unlabeled_53": 128,
+  "n_uniqueID_not_equal_Word": 75,
+  "category53_ones_count": 1003,
+  "typicality_nonzero_count": 1003,
+  "typicality_matches_category53_mask": true
+}
